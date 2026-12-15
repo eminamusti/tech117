@@ -9,7 +9,6 @@
   <link rel="icon" type="image/png" href="img/favicon.png">
   <link rel="stylesheet" href="styles.css?v=5">
 
-  <!-- Prism.js syntax highlighting -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
 
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
@@ -542,7 +541,7 @@
 
           <td>
             <ul>
-              <li>Plastic production requires natural resources.</li>
+              <li>3D printing requires plastic and electricity.</li>
               <li>Electronic components contain metals.</li>
             </ul>
           </td>
@@ -649,13 +648,24 @@
         </tr>
 
         <tr>
-          <td>4WD Chassis Kit (4 DC Motors, 4 Wheels and Chassis)</td>
-          <td>1</td>
-          <td>$25.19</td>
-          <td>$25.19</td>
+          <td>4 DC Motors and 4 Wheels</td>
+          <td>1 set</td>
+          <td>$25.19*</td>
+          <td>$25.19*</td>
           <td>
             <a href="https://x2robotics.ca/4wd-smart-robot-car-chassis-kit-clear"
-               target="_blank" rel="noopener noreferrer">X2 Robotics</a>
+               target="_blank" rel="noopener noreferrer">Comparable 4WD Kit</a>
+          </td>
+        </tr>
+
+        <tr>
+          <td>3D-Printed Chassis</td>
+          <td>1</td>
+          <td>Not calculated</td>
+          <td>Not calculated</td>
+          <td>
+            <a href="https://makerworld.com/en/models/1055864-arduino-robot-car"
+               target="_blank" rel="noopener noreferrer">MakerWorld</a>
           </td>
         </tr>
 
@@ -775,7 +785,7 @@
 
         <tr>
           <td colspan="3">
-            <strong>Estimated Total Purchase Cost</strong>
+            <strong>Estimated Total (Excluding 3D Printing)</strong>
           </td>
           <td><strong>$93.26</strong></td>
           <td>—</td>
@@ -784,6 +794,12 @@
       </tfoot>
 
     </table>
+
+    <p>
+      *The motor and wheel price is based on a comparable
+      commercial kit that also includes a chassis.
+      The actual 3D printing cost was not calculated.
+    </p>
 
     <p>
       Reusing existing electronic components helps reduce
@@ -803,6 +819,11 @@
       The physical prototype represents my proposed solution
       and demonstrates the concept of combining electric
       mobility with automatic safety features.
+    </p>
+
+    <p>
+      The chassis was 3D-printed using the Arduino Robot Car
+      design created by Cmeitspaul21 on MakerWorld.
     </p>
 
     <h3>Front View</h3>
@@ -1282,12 +1303,6 @@ void logData() {
 
     </div>
 
-    <p>
-      This is the latest developed version of the Arduino
-      program. Its complete functionality could not be
-      verified on the final physical prototype.
-    </p>
-
   </section>
 
 
@@ -1319,9 +1334,10 @@ void logData() {
     <h2>Testing &amp; Results</h2>
 
     <p>
-      During development, I tested the electronic components
-      and individual functions separately before combining
-      them into one system.
+      During testing, No-Wall-E was able to perform its main
+      functions, including remote-controlled movement,
+      obstacle detection, warning signals and automatic
+      turn signals.
     </p>
 
     <table>
@@ -1344,7 +1360,7 @@ void logData() {
 
         <tr>
           <td>Red Warning LED</td>
-          <td>Activate when required.</td>
+          <td>Activate when an obstacle is closer than 20 cm.</td>
           <td class="passed">Passed</td>
         </tr>
 
@@ -1367,39 +1383,33 @@ void logData() {
         </tr>
 
         <tr>
-          <td>Infrared Remote Control</td>
-          <td>Receive remote control commands.</td>
+          <td>Remote-Controlled Movement</td>
+          <td>Move forward, backward, left and right.</td>
           <td class="passed">Passed</td>
         </tr>
 
         <tr>
-          <td>Combined Warning System</td>
-          <td>Activate the red LED and buzzer based on distance.</td>
-          <td class="passed">Passed</td>
+          <td>Motor Synchronisation</td>
+          <td>All four motors start at the same time.</td>
+          <td class="failed">Not Passed</td>
         </tr>
 
         <tr>
-          <td>Individual Motor Groups</td>
-          <td>Operate the motor groups separately.</td>
-          <td class="passed">Passed</td>
+          <td>Straight-Line Driving</td>
+          <td>Drive straight when moving forward.</td>
+          <td class="unstable">Inconsistent</td>
         </tr>
 
         <tr>
-          <td>Combined Four-Motor Operation</td>
-          <td>Operate all four motors reliably.</td>
-          <td class="unstable">Unstable</td>
+          <td>Remote Control Reliability</td>
+          <td>Respond consistently to commands.</td>
+          <td class="unstable">Partially Passed</td>
         </tr>
 
         <tr>
-          <td>Final Integrated System</td>
-          <td>Operate all functions together.</td>
-          <td class="failed">Not Operational</td>
-        </tr>
-
-        <tr>
-          <td>Data Logging</td>
-          <td>Collect a complete experimental dataset.</td>
-          <td class="unstable">Not Completed</td>
+          <td>Wiring Connections</td>
+          <td>Maintain stable connections during operation.</td>
+          <td class="unstable">Partially Passed</td>
         </tr>
 
       </tbody>
@@ -1407,9 +1417,21 @@ void logData() {
     </table>
 
     <p>
-      The successful results refer to earlier individual tests.
-      Although several functions worked separately, the final
-      integrated prototype was not fully operational.
+      The main challenge was getting all four motors to start
+      at the same time. The motors on one side always started
+      before the other, causing the vehicle to occasionally
+      drive unevenly.
+    </p>
+
+    <p>
+      The remote control was sometimes unresponsive, and
+      some of the wires occasionally became disconnected.
+    </p>
+
+    <p>
+      Apart from these challenges, the main functions worked
+      as intended during earlier testing. The prototype later
+      stopped working, which prevented further testing.
     </p>
 
   </section>
@@ -1422,58 +1444,46 @@ void logData() {
     <h2>Conclusion &amp; Reflections</h2>
 
     <p>
-      No-Wall-E was developed as an electric vehicle prototype
-      that combines environmental awareness with automatic
-      safety features.
+      Overall, No-Wall-E demonstrated my proposed solution
+      of combining electric mobility with automatic safety
+      features in a small-scale prototype.
     </p>
 
     <p>
-      During development, I successfully tested the ultrasonic
-      sensor, LEDs, buzzer, infrared remote control and automatic
-      turn signals. However, combining all the functions into
-      one system presented several technical challenges.
-    </p>
-
-    <h3>Challenges and Solutions</h3>
-
-    <p>
-      During troubleshooting, I identified damaged battery
-      connection wires and tested the components separately.
-      I also introduced staggered motor starting and
-      non-blocking programming to improve the system.
+      The prototype was able to perform its main functions
+      during development. The biggest challenge was getting
+      all four motors to start at the same time, which
+      affected the vehicle's ability to drive straight.
     </p>
 
     <p>
-      Despite these attempts, the final prototype was not
-      fully operational. The exact cause of the final
-      malfunction could not be confirmed.
+      Other challenges included occasional problems with
+      the remote control and loose wire connections.
     </p>
 
     <h3>What I Learned</h3>
 
     <p>
-      Through this project, I gained practical experience in
-      electronics, Arduino programming, motor control,
-      sensor technology and troubleshooting.
-      I also learned the importance of testing individual
-      components before combining them into a complete system.
+      Through this project, I gained practical experience
+      in electronics, Arduino programming, motor control
+      and troubleshooting. I also learned the importance
+      of testing components individually and ensuring
+      reliable connections between them.
     </p>
 
     <h3>Future Improvements</h3>
 
-    <ul>
-      <li>Improve system reliability.</li>
-      <li>Complete the final testing and data collection.</li>
-      <li>Improve component connections and cable management.</li>
-      <li>Use suitable rechargeable batteries.</li>
-      <li>Continue reusing electronic components.</li>
-    </ul>
+    <p>
+      If I were to continue developing No-Wall-E, I would
+      focus on synchronising the motors, improving the
+      remote control responsiveness and securing the
+      wire connections.
+    </p>
 
     <p>
-      Although the prototype did not meet all the initial
-      requirements, the project provided valuable practical
-      experience and demonstrated the concept of combining
-      electric mobility with automatic safety features.
+      I would also consider using rechargeable batteries
+      to reduce battery waste and improve the environmental
+      sustainability of the prototype.
     </p>
 
   </section>
@@ -1486,6 +1496,26 @@ void logData() {
     <h2>References</h2>
 
     <ul>
+
+      <li>
+        Cmeitspaul21. (n.d.).
+        <em>Arduino Robot Car.</em>
+        MakerWorld.
+        <a href="https://makerworld.com/en/models/1055864-arduino-robot-car?from=search#profileId-1153424"
+           target="_blank" rel="noopener noreferrer">
+          3D-Printed Chassis Design
+        </a>
+      </li>
+
+      <li>
+        lakshyajhalani56. (2021).
+        <em>L298N Motor Driver Arduino.</em>
+        Arduino Project Hub.
+        <a href="https://projecthub.arduino.cc/lakshyajhalani56/l298n-motor-driver-arduino-motors-motor-driver-l298n-7e1b3b"
+           target="_blank" rel="noopener noreferrer">
+          L298N Motor Driver Tutorial
+        </a>
+      </li>
 
       <li>
         United Nations. (n.d.).
@@ -1515,24 +1545,6 @@ void logData() {
       </li>
 
       <li>
-        Arduino. (n.d.).
-        <em>millis() function.</em>
-        <a href="https://docs.arduino.cc/language-reference/en/functions/time/millis/"
-           target="_blank" rel="noopener noreferrer">
-          Arduino Language Reference
-        </a>
-      </li>
-
-      <li>
-        Arduino. (n.d.).
-        <em>micros() function.</em>
-        <a href="https://docs.arduino.cc/language-reference/en/functions/time/micros/"
-           target="_blank" rel="noopener noreferrer">
-          Arduino Language Reference
-        </a>
-      </li>
-
-      <li>
         Arduino-IRremote.
         <em>IRremote Library Documentation.</em>
         <a href="https://github.com/Arduino-IRremote/Arduino-IRremote"
@@ -1547,15 +1559,6 @@ void logData() {
         <a href="https://www.circuitbasics.com/how-to-use-an-ultrasonic-sensor-with-arduino/"
            target="_blank" rel="noopener noreferrer">
           Circuit Basics
-        </a>
-      </li>
-
-      <li>
-        Last Minute Engineers. (n.d.).
-        <em>Ultrasonic sensor tutorial.</em>
-        <a href="https://lastminuteengineers.com/arduino-ultrasonic-sensor-tutorial/"
-           target="_blank" rel="noopener noreferrer">
-          Last Minute Engineers
         </a>
       </li>
 
