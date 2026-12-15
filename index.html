@@ -774,7 +774,9 @@
       <tfoot>
 
         <tr>
-          <td colspan="3"><strong>Estimated Total Purchase Cost</strong></td>
+          <td colspan="3">
+            <strong>Estimated Total Purchase Cost</strong>
+          </td>
           <td><strong>$93.26</strong></td>
           <td>—</td>
         </tr>
@@ -1296,68 +1298,12 @@ void logData() {
     <h2>Data Logging</h2>
 
     <p>
-      The Arduino program includes a data logging function
-      that displays the time, distance, warning status and
-      commanded motor status in the Serial Monitor every second.
+      The Arduino program displays time, distance, warning
+      status and commanded motor status through the
+      Serial Monitor every second.
     </p>
 
     <p>
-      The purpose is to evaluate whether the warning system
-      responds correctly when an obstacle is detected closer
-      than 20 cm.
-    </p>
-
-    <h3>Expected Warning System Behaviour</h3>
-
-    <table>
-
-      <thead>
-        <tr>
-          <th>Distance</th>
-          <th>Red LED</th>
-          <th>Buzzer</th>
-        </tr>
-      </thead>
-
-      <tbody>
-
-        <tr>
-          <td>40 cm</td>
-          <td>OFF</td>
-          <td>OFF</td>
-        </tr>
-
-        <tr>
-          <td>30 cm</td>
-          <td>OFF</td>
-          <td>OFF</td>
-        </tr>
-
-        <tr>
-          <td>20 cm</td>
-          <td>OFF</td>
-          <td>OFF</td>
-        </tr>
-
-        <tr>
-          <td>15 cm</td>
-          <td>ON</td>
-          <td>ON</td>
-        </tr>
-
-        <tr>
-          <td>10 cm</td>
-          <td>ON</td>
-          <td>ON</td>
-        </tr>
-
-      </tbody>
-
-    </table>
-
-    <p>
-      The table shows the expected behaviour based on the
-      Arduino program, not actual recorded measurements.
       A complete dataset could not be collected because
       the prototype stopped working during the final
       stage of development.
