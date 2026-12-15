@@ -14,7 +14,7 @@
 
   <link rel="icon" type="image/png" href="img/favicon.png">
 
-  <!-- Includes the stylesheet file styles.css -->
+  <!-- Stylesheet -->
   <link rel="stylesheet" href="styles.css?v=2" />
 
   <script>
@@ -58,18 +58,26 @@
   <p style="text-align:center;">
     An Electric Vehicle Prototype with Smart Safety Features
   </p>
-  
+
   <div id="print-hero" style="display:none;">
     <img src="" alt="Print Hero Image">
   </div>
+
+
+  <!-- PROJECT INFORMATION -->
 
   <section id="information">
 
     <h2>Project Information</h2>
 
-    <p><strong>Course:</strong> TECH 117 (Computer Engineering Technology, Fall 2025)</p>
+    <p>
+      <strong>Course:</strong>
+      TECH 117 (Computer Engineering Technology, Fall 2025)
+    </p>
 
-    <p><strong>Instructor:</strong> Ph.D. Ana Rodrigues</p>
+    <p>
+      <strong>Instructor:</strong> Ph.D. Ana Rodrigues
+    </p>
 
     <p><strong>Student:</strong></p>
 
@@ -79,6 +87,8 @@
 
   </section>
 
+
+  <!-- INTRODUCTION -->
 
   <section id="introduction">
 
@@ -255,6 +265,8 @@
   </section>
 
 
+  <!-- CIRCUIT DIAGRAM -->
+
   <section id="circuit-diagram">
 
     <h2>Circuit Diagram</h2>
@@ -267,10 +279,12 @@
     </p>
 
     <img src="img/collision-warning-system-Arduino.jpg"
-         alt="Arduino collision warning system">
+         alt="Arduino circuit diagram">
 
   </section>
 
+
+  <!-- ENVIRONMENTAL IMPACT -->
 
   <section id="environment">
 
@@ -292,8 +306,8 @@
 
     <p>
       The following table compares possible distance-sensing
-      technologies. Values are illustrative and depend on
-      the specific sensor.
+      technologies. Prices and power consumption are illustrative
+      estimates and depend on the specific sensor.
     </p>
 
     <table>
@@ -301,7 +315,7 @@
       <thead>
         <tr>
           <th>Evaluation Area</th>
-          <th>Ultrasonic Sensor (HC-SR04)<br><em>(Our Choice)</em></th>
+          <th>Ultrasonic Sensor (HC-SR04)<br><em>(My Choice)</em></th>
           <th>Infrared (IR) Sensor</th>
           <th>Mini LiDAR / ToF Sensor</th>
         </tr>
@@ -315,25 +329,25 @@
 
           <td>
             <ul>
-              <li>Very cheap (~$3.95) and easy to find.</li>
-              <li>Works in any lighting and ignores object color.</li>
+              <li>Low cost and easy to find.</li>
+              <li>Works in different lighting conditions.</li>
               <li>Connects easily to an Arduino.</li>
             </ul>
           </td>
 
           <td>
             <ul>
-              <li>Fast response time with a narrower beam.</li>
-              <li>Small size and low cost (~$10–$15).</li>
-              <li>Not affected by sound or echoes.</li>
+              <li>Fast response time.</li>
+              <li>Small size and relatively low cost.</li>
+              <li>Not affected by acoustic echoes.</li>
             </ul>
           </td>
 
           <td>
             <ul>
-              <li>Very high precision and fast updates.</li>
-              <li>Narrow laser beam avoids false triggers.</li>
-              <li>Works well on most surfaces.</li>
+              <li>High precision and fast measurements.</li>
+              <li>Focused detection area.</li>
+              <li>Suitable for precise distance measurements.</li>
             </ul>
           </td>
 
@@ -345,22 +359,22 @@
 
           <td>
             <ul>
-              <li>Can miss soft or angled surfaces that absorb sound.</li>
+              <li>Can miss soft or angled surfaces.</li>
               <li>Wide detection cone makes precise targeting harder.</li>
             </ul>
           </td>
 
           <td>
             <ul>
-              <li>Fails in bright sunlight or strong room light.</li>
-              <li>Does not work well on dark, shiny, or clear glass surfaces.</li>
+              <li>Can be affected by strong ambient light.</li>
+              <li>Performance depends on the surface of the object.</li>
             </ul>
           </td>
 
           <td>
             <ul>
-              <li>Much more expensive ($15–$50+).</li>
-              <li>Requires more complex code and setup.</li>
+              <li>Generally more expensive.</li>
+              <li>May require more complex programming and setup.</li>
             </ul>
           </td>
 
@@ -374,13 +388,11 @@
             <ul>
               <li>
                 <strong>Energy:</strong>
-                Uses very little power (~15 mA),
-                great for USB or solar power.
+                The HC-SR04 has a relatively low power consumption.
               </li>
               <li>
                 <strong>Waste:</strong>
-                Parts are durable and easy to reuse,
-                reducing electronic waste.
+                The sensor can be reused in future Arduino projects.
               </li>
             </ul>
           </td>
@@ -389,13 +401,12 @@
             <ul>
               <li>
                 <strong>Energy:</strong>
-                Uses slightly more power (~30–40 mA)
-                to shine its light continuously.
+                Power consumption depends on the sensor model.
               </li>
               <li>
                 <strong>Waste:</strong>
-                Optical lenses and diodes are harder
-                to recycle if broken.
+                Electronic and optical components require responsible
+                disposal.
               </li>
             </ul>
           </td>
@@ -404,13 +415,13 @@
             <ul>
               <li>
                 <strong>Energy:</strong>
-                Uses the most power (up to 100 mA),
-                draining batteries faster.
+                Power consumption depends on the model and
+                measurement frequency.
               </li>
               <li>
                 <strong>Waste:</strong>
-                Complex microchips and lasers create
-                a larger environmental footprint.
+                Electronic and optical components can be reused
+                or responsibly recycled where possible.
               </li>
             </ul>
           </td>
@@ -421,526 +432,295 @@
 
     </table>
 
-  </section>
-
-  <!DOCTYPE html>
-<html lang="en">
-
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>No-Wall-E</title>
-
-  <!-- Prism.js syntax highlighting -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" />
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-c.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-cpp.min.js"></script>
-
-  <link rel="icon" type="image/png" href="img/favicon.png">
-
-  <!-- Includes the stylesheet file styles.css -->
-  <link rel="stylesheet" href="styles.css?v=2" />
-
-  <script>
-    window.addEventListener("beforeprint", () => {
-      const proto = document.getElementById("prototypeImage");
-      const printHeroImg = document.querySelector("#print-hero img");
-
-      if (proto && printHeroImg) {
-        printHeroImg.src = proto.src;
-      }
-    });
-  </script>
-</head>
-
-<body>
-
-  <!-- Fixed Navigation Menu -->
-  <nav id="menu">
-    <h3>Menu</h3>
-    <ul>
-      <li><a href="#top">Title</a></li>
-      <li><a href="#information">Project Information</a></li>
-      <li><a href="#introduction">Introduction</a></li>
-      <li><a href="#circuit-diagram">Circuit</a></li>
-      <li><a href="#environment">Environment</a></li>
-      <li><a href="#bom">BoM</a></li>
-      <li><a href="#prototype">Prototype</a></li>
-      <li><a href="#code">Code</a></li>
-      <li><a href="#conclusion">Conclusion</a></li>
-      <li><a href="#references">References</a></li>
-    </ul>
-  </nav>
-
-  <button class="print-button" onclick="window.print()"
-    style="position: fixed; bottom: 24px; right: 24px; padding: 10px 16px; background: #2563eb; color: white; border: none; border-radius: 8px; cursor: pointer; box-shadow: 0 2px 6px rgba(0,0,0,0.15); font-size: 0.9rem; z-index: 2000;">
-    Print This Page
-  </button>
-
-  <h1 id="top">No-Wall-E</h1>
-
-  <p style="text-align:center;">
-    An Electric Vehicle Prototype with Smart Safety Features
-  </p>
-
-  <div id="print-hero" style="display:none;">
-    <img src="" alt="Print Hero Image">
-  </div>
-
-  <section id="information">
-
-    <h2>Project Information</h2>
-
-    <p><strong>Course:</strong> TECH 117 (Computer Engineering Technology, Fall 2025)</p>
-
-    <p><strong>Instructor:</strong> Ph.D. Ana Rodrigues</p>
-
-    <p><strong>Student:</strong></p>
-
-    <ul>
-      <li>Emina Mustagrudic</li>
-    </ul>
+    <p>
+      I chose the HC-SR04 ultrasonic sensor because it is affordable,
+      easy to connect to the Arduino and suitable for the distance
+      measurements required by this prototype.
+    </p>
 
   </section>
 
 
-  <section id="introduction">
-
-    <h2>Introduction &amp; Problem Context</h2>
-
-    <p>
-      Today, we face environmental issues such as climate change and air
-      pollution. Vehicles powered by gasoline and diesel contribute to
-      these problems by releasing CO₂ and other harmful emissions.
-      This inspired me to explore electric vehicle technology and
-      consider how it can be combined with automatic safety features.
-    </p>
-
-    <p>
-      My proposed solution is No-Wall-E, a small electric remote-controlled
-      vehicle prototype developed using an Arduino Uno. The prototype
-      demonstrates this solution on a small scale. It is not intended
-      for use on public roads.
-    </p>
-
-    <p>
-      The prototype uses battery-powered electric motors instead of a
-      combustion engine and produces no direct exhaust emissions during
-      operation. It also includes automatic obstacle warnings and
-      turn signals.
-    </p>
-
-
-    <h2>Project Description</h2>
-
-    <p>
-      No-Wall-E is an embedded systems project that combines electronics,
-      programming, motor control and sensor technology. An infrared
-      remote control allows the user to drive forward, backward,
-      left and right.
-    </p>
-
-    <p>
-      An HC-SR04 ultrasonic sensor measures the distance to objects
-      in front of the prototype. When an object is detected closer
-      than 20 cm, a red LED and a buzzer warn the user.
-      The warning system does not automatically stop the vehicle.
-      Yellow LEDs indicate left and right turns.
-    </p>
-
-    <p>
-      The Arduino also sends distance measurements and system
-      information to the Serial Monitor for data collection.
-    </p>
-
-
-    <h2>UN Sustainable Development Goals</h2>
-
-    <p>
-      The prototype relates to the following United Nations
-      Sustainable Development Goals:
-    </p>
-
-    <ul>
-
-      <li>
-        <strong>SDG 11 – Sustainable Cities and Communities:</strong>
-        The prototype demonstrates electric mobility and automatic
-        warning features on a small scale.
-      </li>
-
-      <li>
-        <strong>SDG 12 – Responsible Consumption and Production:</strong>
-        Reusing electronic components, reducing material waste and
-        choosing suitable rechargeable batteries are possible ways
-        to reduce the environmental impact of the prototype.
-      </li>
-
-      <li>
-        <strong>SDG 13 – Climate Action:</strong>
-        The project explores electric vehicle technology as an
-        alternative to fuel-powered vehicles. Its actual environmental
-        benefits have not been measured.
-      </li>
-
-    </ul>
-
-
-    <h2>Requirement Analysis</h2>
-
-    <p>
-      The system must use an Arduino Uno to control the electric
-      motors and automatic warning features.
-    </p>
-
-    <ul>
-
-      <li>
-        Battery-powered remote-controlled movement in all four directions.
-      </li>
-
-      <li>
-        Red LED and buzzer activated when a valid distance
-        measurement is below 20 cm.
-      </li>
-
-      <li>
-        Red LED and buzzer turned off when the measured distance
-        is 20 cm or greater.
-      </li>
-
-      <li>
-        Automatic left and right turn signals, turned off when
-        driving straight or stopping.
-      </li>
-
-      <li>
-        Automatic collection of distance measurements through
-        the Arduino Serial Monitor.
-      </li>
-
-      <li>
-        Motor stop when the remote control signal is lost.
-      </li>
-
-    </ul>
-
-
-    <h2>System Limitations</h2>
-
-    <ul>
-
-      <li>
-        <strong>Limited Arduino pins:</strong>
-        Plan the pin connections carefully and use analog pins
-        as digital pins if necessary.
-      </li>
-
-      <li>
-        <strong>Budget and component limitations:</strong>
-        Reuse suitable components from the existing Arduino kit
-        where possible.
-      </li>
-
-      <li>
-        <strong>Sensor limitations:</strong>
-        Soft, small or angled objects may be difficult to detect.
-        Test different objects and sensor positions.
-      </li>
-
-      <li>
-        <strong>Battery and motor limitations:</strong>
-        Starting four motors together can cause a high current demand.
-        Use an appropriately rated power supply and motor driver,
-        and test staggered motor starting.
-      </li>
-
-      <li>
-        <strong>Remote control limitations:</strong>
-        Infrared control requires a suitable line of sight and
-        has a limited operating range.
-      </li>
-
-      <li>
-        <strong>Programming challenges:</strong>
-        Use non-blocking timing with <code>millis()</code> and
-        <code>micros()</code> to manage functions and test
-        each feature separately.
-      </li>
-
-      <li>
-        <strong>Prototype limitations:</strong>
-        This small-scale model does not establish the environmental
-        performance or road safety of a full-size vehicle.
-      </li>
-
-    </ul>
-
-  </section>
-
-
-  <section id="circuit-diagram">
-
-    <h2>Circuit Diagram</h2>
-
-    <p>
-      The Arduino receives infrared commands and controls the four
-      electric motors through an L298N motor driver. The ultrasonic
-      sensor provides distance measurements for the warning LED
-      and buzzer.
-    </p>
-
-    <img src="img/collision-warning-system-Arduino.jpg"
-         alt="Arduino collision warning system">
-
-  </section>
-
-
-  <section id="environment">
-
-    <h2>Environmental Impact Assessment</h2>
-
-    <p>
-      Environmental awareness was one of the main motivations
-      behind No-Wall-E. The prototype uses electric motors and
-      produces no direct exhaust emissions during operation.
-      However, batteries, electricity, electronic components
-      and plastic materials still have environmental impacts.
-    </p>
-
-    <p>
-      Reusing components, choosing suitable rechargeable batteries
-      and reducing waste are possible improvements.
-      The overall environmental impact has not been measured.
-    </p>
-
-    <p>
-      The following table compares possible distance-sensing
-      technologies. Values are illustrative and depend on
-      the specific sensor.
-    </p>
-
-    <table>
-
-      <thead>
-        <tr>
-          <th>Evaluation Area</th>
-          <th>Ultrasonic Sensor (HC-SR04)<br><em>(Our Choice)</em></th>
-          <th>Infrared (IR) Sensor</th>
-          <th>Mini LiDAR / ToF Sensor</th>
-        </tr>
-      </thead>
-
-      <tbody>
-
-        <tr>
-
-          <td><strong>Advantages</strong></td>
-
-          <td>
-            <ul>
-              <li>Very cheap (~$3.95) and easy to find.</li>
-              <li>Works in any lighting and ignores object color.</li>
-              <li>Connects easily to an Arduino.</li>
-            </ul>
-          </td>
-
-          <td>
-            <ul>
-              <li>Fast response time with a narrower beam.</li>
-              <li>Small size and low cost (~$10–$15).</li>
-              <li>Not affected by sound or echoes.</li>
-            </ul>
-          </td>
-
-          <td>
-            <ul>
-              <li>Very high precision and fast updates.</li>
-              <li>Narrow laser beam avoids false triggers.</li>
-              <li>Works well on most surfaces.</li>
-            </ul>
-          </td>
-
-        </tr>
-
-        <tr>
-
-          <td><strong>Disadvantages</strong></td>
-
-          <td>
-            <ul>
-              <li>Can miss soft or angled surfaces that absorb sound.</li>
-              <li>Wide detection cone makes precise targeting harder.</li>
-            </ul>
-          </td>
-
-          <td>
-            <ul>
-              <li>Fails in bright sunlight or strong room light.</li>
-              <li>Does not work well on dark, shiny, or clear glass surfaces.</li>
-            </ul>
-          </td>
-
-          <td>
-            <ul>
-              <li>Much more expensive ($15–$50+).</li>
-              <li>Requires more complex code and setup.</li>
-            </ul>
-          </td>
-
-        </tr>
-
-        <tr>
-
-          <td><strong>Sustainability Evaluation</strong></td>
-
-          <td>
-            <ul>
-              <li>
-                <strong>Energy:</strong>
-                Uses very little power (~15 mA),
-                great for USB or solar power.
-              </li>
-              <li>
-                <strong>Waste:</strong>
-                Parts are durable and easy to reuse,
-                reducing electronic waste.
-              </li>
-            </ul>
-          </td>
-
-          <td>
-            <ul>
-              <li>
-                <strong>Energy:</strong>
-                Uses slightly more power (~30–40 mA)
-                to shine its light continuously.
-              </li>
-              <li>
-                <strong>Waste:</strong>
-                Optical lenses and diodes are harder
-                to recycle if broken.
-              </li>
-            </ul>
-          </td>
-
-          <td>
-            <ul>
-              <li>
-                <strong>Energy:</strong>
-                Uses the most power (up to 100 mA),
-                draining batteries faster.
-              </li>
-              <li>
-                <strong>Waste:</strong>
-                Complex microchips and lasers create
-                a larger environmental footprint.
-              </li>
-            </ul>
-          </td>
-
-        </tr>
-
-      </tbody>
-
-    </table>
-
-  </section>
+  <!-- BILL OF MATERIALS -->
 
   <section id="bom">
+
     <h2>Bill of Materials (BoM)</h2>
+
+    <p>
+      The table below shows the components used to build the
+      No-Wall-E electric vehicle prototype. The prices are
+      estimated online retail prices in Canadian dollars (CAD).
+      Shipping costs and taxes are not included.
+    </p>
+
     <table>
+
       <thead>
+
         <tr>
           <th>Item</th>
           <th>Qty</th>
-          <th>Unit Price</th>
-          <th>Subtotal</th>
+          <th>Unit Price (CAD)</th>
+          <th>Subtotal (CAD)</th>
           <th>Source</th>
         </tr>
+
       </thead>
+
       <tbody>
+
         <tr>
-          <td>Arduino Uno Rev3</td>
+          <td>Arduino Uno R3</td>
           <td>1</td>
-          <td>$27.60</td>
-          <td>$27.60</td>
-          <td><a href="https://store-usa.arduino.cc/products/arduino-uno-rev3">Arduino Store</a></td>
+          <td>$35.99</td>
+          <td>$35.99</td>
+          <td>
+            <a href="https://www.canadarobotix.com/"
+               target="_blank" rel="noopener noreferrer">
+              Canada Robotix
+            </a>
+          </td>
         </tr>
+
+        <tr>
+          <td>L298N Motor Driver</td>
+          <td>1</td>
+          <td>$4.19</td>
+          <td>$4.19</td>
+          <td>
+            <a href="https://x2robotics.ca/motor-drivers-and-controllers/l298n-motor-driver-board-2a"
+               target="_blank" rel="noopener noreferrer">
+              X2 Robotics
+            </a>
+          </td>
+        </tr>
+
+        <tr>
+          <td>4WD Chassis Kit (4 DC Motors, 4 Wheels and Chassis)</td>
+          <td>1</td>
+          <td>$25.19</td>
+          <td>$25.19</td>
+          <td>
+            <a href="https://x2robotics.ca/4wd-smart-robot-car-chassis-kit-clear"
+               target="_blank" rel="noopener noreferrer">
+              X2 Robotics
+            </a>
+          </td>
+        </tr>
+
         <tr>
           <td>HC-SR04 Ultrasonic Sensor</td>
           <td>1</td>
-          <td>$3.95</td>
-          <td>$3.95</td>
-          <td><a href="https://www.adafruit.com/product/3942">Adafruit</a></td>
+          <td>$3.49</td>
+          <td>$3.49</td>
+          <td>
+            <a href="https://x2robotics.ca/hc-sr04-ultrasonic-ranging-sensor-5v"
+               target="_blank" rel="noopener noreferrer">
+              X2 Robotics
+            </a>
+          </td>
         </tr>
+
+        <tr>
+          <td>IR Receiver and Remote Control</td>
+          <td>1 set</td>
+          <td>$4.59</td>
+          <td>$4.59</td>
+          <td>
+            <a href="https://x2robotics.ca/infrared-ir-wireless-remote-control-kit-17-keys"
+               target="_blank" rel="noopener noreferrer">
+              X2 Robotics
+            </a>
+          </td>
+        </tr>
+
         <tr>
           <td>Passive Buzzer</td>
           <td>1</td>
-          <td>$0.95</td>
-          <td>$0.95</td>
-          <td><a href="https://www.sparkfun.com/passive-buzzer-module.html">SparkFun</a></td>
+          <td>$1.00</td>
+          <td>$1.00</td>
+          <td>
+            <a href="https://www.amazon.ca/s?k=arduino+passive+buzzer"
+               target="_blank" rel="noopener noreferrer">
+              Amazon Canada
+            </a>
+          </td>
         </tr>
+
         <tr>
-          <td>LEDs (Red, Yellow, Green)</td>
-          <td>3</td>
+          <td>Red LED</td>
+          <td>1</td>
           <td>$0.20</td>
-          <td>$0.60</td>
-          <td>Adafruit</td>
+          <td>$0.20</td>
+          <td>
+            <a href="https://www.amazon.ca/s?k=red+led+5mm"
+               target="_blank" rel="noopener noreferrer">
+              Amazon Canada
+            </a>
+          </td>
         </tr>
+
         <tr>
-          <td>220 Ω Resistors</td>
-          <td>3</td>
-          <td>$0.03</td>
-          <td>$0.09</td>
-          <td>Adafruit</td>
+          <td>Yellow LEDs</td>
+          <td>2</td>
+          <td>$0.20</td>
+          <td>$0.40</td>
+          <td>
+            <a href="https://www.amazon.ca/s?k=yellow+led+5mm"
+               target="_blank" rel="noopener noreferrer">
+              Amazon Canada
+            </a>
+          </td>
         </tr>
+
+        <tr>
+          <td>330 Ω Resistors</td>
+          <td>3</td>
+          <td>$0.10</td>
+          <td>$0.30</td>
+          <td>
+            <a href="https://www.amazon.ca/s?k=330+ohm+resistors"
+               target="_blank" rel="noopener noreferrer">
+              Amazon Canada
+            </a>
+          </td>
+        </tr>
+
         <tr>
           <td>Breadboard</td>
           <td>1</td>
           <td>$4.95</td>
           <td>$4.95</td>
-          <td><a href="https://www.adafruit.com/product/64">Adafruit</a></td>
+          <td>
+            <a href="https://www.amazon.ca/s?k=arduino+breadboard"
+               target="_blank" rel="noopener noreferrer">
+              Amazon Canada
+            </a>
+          </td>
         </tr>
+
         <tr>
           <td>Jumper Wires</td>
           <td>1 set</td>
           <td>$3.50</td>
           <td>$3.50</td>
-          <td><a href="https://www.sparkfun.com/jumper-wires-standard-7-m-m-30-awg-30-pack.html">SparkFun</a></td>
+          <td>
+            <a href="https://www.amazon.ca/s?k=arduino+jumper+wires"
+               target="_blank" rel="noopener noreferrer">
+              Amazon Canada
+            </a>
+          </td>
         </tr>
-      </tbody>
-      <tfoot>
+
         <tr>
-          <td colspan="3">Estimated Total</td>
-          <td>$41.64</td>
+          <td>6 x AA Battery Holder</td>
+          <td>1</td>
+          <td>$1.99</td>
+          <td>$1.99</td>
+          <td>
+            <a href="https://www.canadarobotix.com/"
+               target="_blank" rel="noopener noreferrer">
+              Canada Robotix
+            </a>
+          </td>
+        </tr>
+
+        <tr>
+          <td>AA Alkaline Batteries (8-Pack)</td>
+          <td>1 pack</td>
+          <td>$8.47</td>
+          <td>$8.47</td>
+          <td>
+            <a href="https://www.walmart.ca/en/browse/electronics/batteries/aa-batteries/10003-20036-6000199041979"
+               target="_blank" rel="noopener noreferrer">
+              Walmart Canada
+            </a>
+          </td>
+        </tr>
+
+      </tbody>
+
+      <tfoot>
+
+        <tr>
+          <td colspan="3"><strong>Estimated Total</strong></td>
+          <td><strong>$94.26</strong></td>
           <td>—</td>
         </tr>
+
       </tfoot>
+
     </table>
+
+
+    <h3>Cost and Sustainability Considerations</h3>
+
+    <p>
+      One of my goals was to build an affordable electric vehicle
+      prototype using accessible electronic components. The estimated
+      total cost of the prototype is $94.26 CAD.
+    </p>
+
+    <p>
+      Many of the components can be reused in future projects,
+      including the Arduino Uno, motor driver, sensors, LEDs and
+      DC motors. This can help reduce electronic waste and the
+      cost of developing future prototypes.
+    </p>
+
+    <p>
+      A possible future improvement would be to use suitable
+      rechargeable batteries instead of disposable batteries
+      to reduce battery waste.
+    </p>
+
   </section>
+
+
+  <!-- PROTOTYPE -->
 
   <section id="prototype">
+
     <h2>Prototype</h2>
-    <p>The following image shows the assembled prototype on a breadboard.</p>
-    <img id="prototypeImage" src="img/prototype.jpg" alt="Collision warning system prototype">
+
+    <p>
+      The physical prototype of No-Wall-E consists of a four-wheel
+      electric vehicle controlled by an Arduino Uno.
+    </p>
+
+    <img id="prototypeImage"
+         src="img/prototype.jpg"
+         alt="Prototype image">
+
+    <!-- Replace the image with the final No-Wall-E prototype -->
+
   </section>
 
+
+  <!-- ARDUINO CODE -->
+
   <section id="code">
+
     <h2>Arduino Code</h2>
-    <p>The following Arduino code controls the system, lighting LEDs and activating the buzzer based on distance
-      readings from the HC-SR04 sensor.</p>
+
+    <p>
+      The code below is the original collision warning system
+      example. It will be replaced with the final No-Wall-E
+      Arduino program.
+    </p>
+
     <div class="code-container" style="position: relative;">
+
       <button class="copy-btn" onclick="copyCode()"
-        style="position:absolute; top:8px; right:8px; z-index:10;">Copy</button>
+        style="position:absolute; top:8px; right:8px; z-index:10;">
+        Copy
+      </button>
+
       <pre class="line-numbers"><code id="arduinoCode" class="language-cpp">
 // Collision Warning System with Distance Sensor (HC-SR04)
 // Author: Ana Rodrigues
 // Oct 2, 2025
-// Object is farther than 30cm: Green LED lights up
-// Object is closer than 30 cm, but more than 10cm away: Yellow LED lights, buzzer plays 300Hz tone
-// Object is closer than 10cm: Red LED lights up, buzzer plays 500Hz tone
 
 // LED pins
 const int greenLED = 2;
@@ -964,6 +744,7 @@ void setup() {
 }
 
 void loop() {
+
   // Measure distance
   digitalWrite(trigPin, LOW);
   delayMicroseconds(2);
@@ -977,38 +758,39 @@ void loop() {
   Serial.print("Distance: ");
   Serial.print(distance);
   Serial.println(" cm");
-  
-  // Error in measurement:
-  if (distance <= 0)
+
+  // Error in measurement
+  if (distance &lt;= 0)
     return;
 
-  // Too close:
-  if (distance <= 10) {
+  // Too close
+  if (distance &lt;= 10) {
     digitalWrite(greenLED, LOW);
     digitalWrite(yellowLED, LOW);
     digitalWrite(redLED, HIGH);
-    tone(buzzer, 500); // Play 500Hz tone
+    tone(buzzer, 500);
     return;
   }
 
-  // Midrange:
-  if (distance <= 30) {
+  // Midrange
+  if (distance &lt;= 30) {
     digitalWrite(greenLED, LOW);
     digitalWrite(yellowLED, HIGH);
     digitalWrite(redLED, LOW);
-    tone(buzzer, 300); // Play 300Hz tone
+    tone(buzzer, 300);
     return;
   }
 
-  // Normal status:
+  // Normal status
   digitalWrite(greenLED, HIGH);
   digitalWrite(yellowLED, LOW);
   digitalWrite(redLED, LOW);
-  noTone(buzzer); // stop buzzer
+  noTone(buzzer);
 
   delay(100);
 }
       </code></pre>
+
     </div>
 
     <script>
@@ -1019,284 +801,107 @@ void loop() {
         });
       }
     </script>
+
   </section>
 
 
- <section id="conclusion">
-    <h2>Conclusion & Reflections</h2>
+  <!-- CONCLUSION -->
+
+  <section id="conclusion">
+
+    <h2>Conclusion &amp; Reflections</h2>
+
+    <!-- Replace with final No-Wall-E conclusion after testing -->
+
     <p>
-      This project successfully shows how an Arduino and an ultrasonic sensor can work together to create an affordable, practical collision warning system that improves safety in tight spaces.
+      The final conclusion will be based on the testing and
+      evaluation of the No-Wall-E electric vehicle prototype.
     </p>
 
-    <h3>What We Learned</h3>
-    <ul>
-      <li>
-        <strong>How Ultrasonic Sensors Work:</strong> We learned how sound waves bounce off objects and how to calculate the time it takes to measure exact distances.
-      </li>
-      <li>
-        <strong>Programming Conditional Controls:</strong> We learned how to write code that changes the system's behavior: switching between green, yellow, and red lights and different buzzer beeps depending on how close an object is.
-      </li>
-      <li>
-        <strong>Hands-on Circuit Building:</strong> We gained practical experience wiring components on a breadboard, choosing the right resistors, and testing our hardware safely.
-      </li>
-    </ul>
+    <h3>What I Learned</h3>
 
-    <h3>Challenge and Solution</h3>
     <p>
-      <strong>Challenge:</strong> At first, the sensor sometimes gave jumpy, erratic readings because sound waves bounced off soft surfaces or awkward angles, causing the lights and buzzer to flicker randomly.
+      This section will describe the knowledge and practical
+      experience gained during the development of the prototype.
     </p>
+
+    <h3>Challenges and Solutions</h3>
+
     <p>
-      <strong>Solution:</strong> We fixed this by adding a quick check in our code to ignore bad or zero-value readings, which made the warning system smooth and dependable.
+      This section will describe the technical challenges
+      experienced during the project and the methods used
+      to address them.
     </p>
+
   </section>
+
+
+  <!-- REFERENCES -->
 
   <section id="references">
+
     <h2>References</h2>
+
     <ul>
+
       <li>
         Arduino Project Hub. (n.d.).
         <em>Ultrasonic sensor projects.</em>
-        Arduino Project Hub.
-        <a href="https://projecthub.arduino.cc/projects/tags/ultrasonic-sensor" target="_blank"
-          rel="noopener noreferrer">
-          https://projecthub.arduino.cc/projects/tags/ultrasonic-sensor
+        <a href="https://projecthub.arduino.cc/projects/tags/ultrasonic-sensor"
+           target="_blank" rel="noopener noreferrer">
+          Arduino Project Hub
         </a>
       </li>
+
       <li>
         Arduino Project Hub. (n.d.).
         <em>Buzzer projects.</em>
-        Arduino Project Hub.
-        <a href="https://create.arduino.cc/projecthub/projects/tags/buzzer" target="_blank" rel="noopener noreferrer">
-          https://create.arduino.cc/projecthub/projects/tags/buzzer
+        <a href="https://create.arduino.cc/projecthub/projects/tags/buzzer"
+           target="_blank" rel="noopener noreferrer">
+          Arduino Project Hub
         </a>
       </li>
+
       <li>
         Arduino Project Hub. (n.d.).
         <em>LED projects.</em>
-        Arduino Project Hub.
-        <a href="https://projecthub.arduino.cc/projects/tags/led" target="_blank" rel="noopener noreferrer">
-          https://projecthub.arduino.cc/projects/tags/led
+        <a href="https://projecthub.arduino.cc/projects/tags/led"
+           target="_blank" rel="noopener noreferrer">
+          Arduino Project Hub
         </a>
       </li>
+
       <li>
         Instructables. (n.d.).
         <em>Distance measurement using ultrasonic sensor.</em>
-        Instructables.
-        <a href="https://www.instructables.com/Arduino-Distance-Measurement-Using-Ultrasonic-Senso/" target="_blank"
-          rel="noopener noreferrer">
-          https://www.instructables.com/Arduino-Distance-Measurement-Using-Ultrasonic-Senso/
+        <a href="https://www.instructables.com/Arduino-Distance-Measurement-Using-Ultrasonic-Senso/"
+           target="_blank" rel="noopener noreferrer">
+          Instructables
         </a>
       </li>
+
       <li>
         Circuit Basics. (n.d.).
         <em>How to use an ultrasonic sensor with Arduino.</em>
-        Circuit Basics.
-        <a href="https://www.circuitbasics.com/how-to-use-an-ultrasonic-sensor-with-arduino/" target="_blank"
-          rel="noopener noreferrer">
-          https://www.circuitbasics.com/how-to-use-an-ultrasonic-sensor-with-arduino/
+        <a href="https://www.circuitbasics.com/how-to-use-an-ultrasonic-sensor-with-arduino/"
+           target="_blank" rel="noopener noreferrer">
+          Circuit Basics
         </a>
       </li>
+
       <li>
         Last Minute Engineers. (n.d.).
         <em>Ultrasonic sensor tutorial.</em>
-        Last Minute Engineers.
-        <a href="https://lastminuteengineers.com/ultrasonic-sensor-arduino-tutorial/" target="_blank"
-          rel="noopener noreferrer">
-          https://lastminuteengineers.com/ultrasonic-sensor-arduino-tutorial/
+        <a href="https://lastminuteengineers.com/ultrasonic-sensor-arduino-tutorial/"
+           target="_blank" rel="noopener noreferrer">
+          Last Minute Engineers
         </a>
       </li>
-    </ul>
-  </section>
-</body>
 
-</html>
-
-  <section id="prototype">
-    <h2>Prototype</h2>
-    <p>The following image shows the assembled prototype on a breadboard.</p>
-    <img id="prototypeImage" src="img/prototype.jpg" alt="Collision warning system prototype">
-  </section>
-
-  <section id="code">
-    <h2>Arduino Code</h2>
-    <p>The following Arduino code controls the system, lighting LEDs and activating the buzzer based on distance
-      readings from the HC-SR04 sensor.</p>
-    <div class="code-container" style="position: relative;">
-      <button class="copy-btn" onclick="copyCode()"
-        style="position:absolute; top:8px; right:8px; z-index:10;">Copy</button>
-      <pre class="line-numbers"><code id="arduinoCode" class="language-cpp">
-// Collision Warning System with Distance Sensor (HC-SR04)
-// Author: Ana Rodrigues
-// Oct 2, 2025
-// Object is farther than 30cm: Green LED lights up
-// Object is closer than 30 cm, but more than 10cm away: Yellow LED lights, buzzer plays 300Hz tone
-// Object is closer than 10cm: Red LED lights up, buzzer plays 500Hz tone
-
-// LED pins
-const int greenLED = 2;
-const int yellowLED = 3;
-const int redLED = 4;
-
-// Ultrasonic sensor pins
-const int trigPin = 9;
-const int echoPin = 10;
-
-// Passive buzzer pin
-const int buzzer = 11;
-
-void setup() {
-  pinMode(greenLED, OUTPUT);
-  pinMode(yellowLED, OUTPUT);
-  pinMode(redLED, OUTPUT);
-  pinMode(trigPin, OUTPUT);
-  pinMode(echoPin, INPUT);
-  Serial.begin(9600);
-}
-
-void loop() {
-  // Measure distance
-  digitalWrite(trigPin, LOW);
-  delayMicroseconds(2);
-  digitalWrite(trigPin, HIGH);
-  delayMicroseconds(10);
-  digitalWrite(trigPin, LOW);
-
-  long duration = pulseIn(echoPin, HIGH);
-  long distance = duration * 0.034 / 2;
-
-  Serial.print("Distance: ");
-  Serial.print(distance);
-  Serial.println(" cm");
-  
-  // Error in measurement:
-  if (distance <= 0)
-    return;
-
-  // Too close:
-  if (distance <= 10) {
-    digitalWrite(greenLED, LOW);
-    digitalWrite(yellowLED, LOW);
-    digitalWrite(redLED, HIGH);
-    tone(buzzer, 500); // Play 500Hz tone
-    return;
-  }
-
-  // Midrange:
-  if (distance <= 30) {
-    digitalWrite(greenLED, LOW);
-    digitalWrite(yellowLED, HIGH);
-    digitalWrite(redLED, LOW);
-    tone(buzzer, 300); // Play 300Hz tone
-    return;
-  }
-
-  // Normal status:
-  digitalWrite(greenLED, HIGH);
-  digitalWrite(yellowLED, LOW);
-  digitalWrite(redLED, LOW);
-  noTone(buzzer); // stop buzzer
-
-  delay(100);
-}
-      </code></pre>
-    </div>
-
-    <script>
-      function copyCode() {
-        const code = document.getElementById('arduinoCode').innerText;
-        navigator.clipboard.writeText(code).then(() => {
-          alert('Code copied to clipboard!');
-        });
-      }
-    </script>
-  </section>
-
-
- <section id="conclusion">
-    <h2>Conclusion & Reflections</h2>
-    <p>
-      This project successfully shows how an Arduino and an ultrasonic sensor can work together to create an affordable, practical collision warning system that improves safety in tight spaces.
-    </p>
-
-    <h3>What We Learned</h3>
-    <ul>
-      <li>
-        <strong>How Ultrasonic Sensors Work:</strong> We learned how sound waves bounce off objects and how to calculate the time it takes to measure exact distances.
-      </li>
-      <li>
-        <strong>Programming Conditional Controls:</strong> We learned how to write code that changes the system's behavior: switching between green, yellow, and red lights and different buzzer beeps depending on how close an object is.
-      </li>
-      <li>
-        <strong>Hands-on Circuit Building:</strong> We gained practical experience wiring components on a breadboard, choosing the right resistors, and testing our hardware safely.
-      </li>
     </ul>
 
-    <h3>Challenge and Solution</h3>
-    <p>
-      <strong>Challenge:</strong> At first, the sensor sometimes gave jumpy, erratic readings because sound waves bounced off soft surfaces or awkward angles, causing the lights and buzzer to flicker randomly.
-    </p>
-    <p>
-      <strong>Solution:</strong> We fixed this by adding a quick check in our code to ignore bad or zero-value readings, which made the warning system smooth and dependable.
-    </p>
   </section>
 
-  <section id="references">
-    <h2>References</h2>
-    <ul>
-      <li>
-        Arduino Project Hub. (n.d.).
-        <em>Ultrasonic sensor projects.</em>
-        Arduino Project Hub.
-        <a href="https://projecthub.arduino.cc/projects/tags/ultrasonic-sensor" target="_blank"
-          rel="noopener noreferrer">
-          https://projecthub.arduino.cc/projects/tags/ultrasonic-sensor
-        </a>
-      </li>
-      <li>
-        Arduino Project Hub. (n.d.).
-        <em>Buzzer projects.</em>
-        Arduino Project Hub.
-        <a href="https://create.arduino.cc/projecthub/projects/tags/buzzer" target="_blank" rel="noopener noreferrer">
-          https://create.arduino.cc/projecthub/projects/tags/buzzer
-        </a>
-      </li>
-      <li>
-        Arduino Project Hub. (n.d.).
-        <em>LED projects.</em>
-        Arduino Project Hub.
-        <a href="https://projecthub.arduino.cc/projects/tags/led" target="_blank" rel="noopener noreferrer">
-          https://projecthub.arduino.cc/projects/tags/led
-        </a>
-      </li>
-      <li>
-        Instructables. (n.d.).
-        <em>Distance measurement using ultrasonic sensor.</em>
-        Instructables.
-        <a href="https://www.instructables.com/Arduino-Distance-Measurement-Using-Ultrasonic-Senso/" target="_blank"
-          rel="noopener noreferrer">
-          https://www.instructables.com/Arduino-Distance-Measurement-Using-Ultrasonic-Senso/
-        </a>
-      </li>
-      <li>
-        Circuit Basics. (n.d.).
-        <em>How to use an ultrasonic sensor with Arduino.</em>
-        Circuit Basics.
-        <a href="https://www.circuitbasics.com/how-to-use-an-ultrasonic-sensor-with-arduino/" target="_blank"
-          rel="noopener noreferrer">
-          https://www.circuitbasics.com/how-to-use-an-ultrasonic-sensor-with-arduino/
-        </a>
-      </li>
-      <li>
-        Last Minute Engineers. (n.d.).
-        <em>Ultrasonic sensor tutorial.</em>
-        Last Minute Engineers.
-        <a href="https://lastminuteengineers.com/ultrasonic-sensor-arduino-tutorial/" target="_blank"
-          rel="noopener noreferrer">
-          https://lastminuteengineers.com/ultrasonic-sensor-arduino-tutorial/
-        </a>
-      </li>
-    </ul>
-  </section>
 </body>
 
 </html>
