@@ -7,7 +7,7 @@
   <title>No-Wall-E</title>
 
   <link rel="icon" type="image/png" href="img/favicon.png">
-  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="styles.css?v=5">
 
   <!-- Prism.js syntax highlighting -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
@@ -229,87 +229,53 @@
     </p>
 
     <p>
-      The prototype uses battery-powered electric motors instead
-      of a combustion engine and produces no direct exhaust
-      emissions during operation. It also includes automatic
-      obstacle warnings and turn signals.
+      The prototype uses electric motors instead of a combustion
+      engine and produces no direct exhaust emissions during
+      operation. It demonstrates how electric vehicle technology
+      can be combined with automatic safety features on a
+      small scale.
     </p>
 
-    <p>
-      The goal of this project is to demonstrate how electric
-      vehicle technology and simple electronic systems can be
-      combined to explore a more environmentally responsible
-      and safer approach to mobility.
-    </p>
-
-    <p>
-      No-Wall-E demonstrates the proposed solution on a small
-      scale and is not intended for use on public roads.
-    </p>
-
-
-    <!-- PROJECT DESCRIPTION -->
 
     <h2>Project Description</h2>
 
     <p>
       No-Wall-E is an embedded systems project based on an
-      Arduino Uno microcontroller. The prototype is powered
-      by batteries and uses four electric DC motors.
+      Arduino Uno. The prototype uses four electric DC motors
+      and is controlled using an infrared remote control.
     </p>
 
     <p>
-      The vehicle is controlled using an infrared remote
-      control, allowing the user to move forward, backward,
-      left and right.
+      An HC-SR04 ultrasonic sensor measures the distance to
+      objects in front of the vehicle. When an object is
+      detected closer than 20 cm, a red LED and a buzzer
+      automatically activate to warn the user.
     </p>
 
     <p>
-      An HC-SR04 ultrasonic sensor measures the distance
-      to objects in front of the prototype by sending out
-      sound waves and measuring the time it takes for
-      them to return.
-    </p>
-
-    <p>
-      When an object is detected closer than 20 cm,
-      a red LED and a buzzer automatically activate
-      to warn the user.
-    </p>
-
-    <p>
-      The warning system does not automatically stop
-      the vehicle. The user remains responsible for
-      controlling its movement.
+      The warning system does not automatically stop the
+      vehicle. The user remains responsible for controlling
+      its movement.
     </p>
 
     <p>
       Two yellow LEDs function as automatic turn signals.
-      When the user turns left or right, the corresponding
-      LED automatically blinks.
+      The corresponding LED blinks when the vehicle turns
+      left or right.
     </p>
 
     <p>
-      The Arduino program also includes a data logging function
-      that sends distance measurements and system information
-      to the Serial Monitor.
+      The Arduino program also includes a data logging
+      function that sends distance measurements and system
+      information to the Serial Monitor.
     </p>
 
-    <p>
-      The project combines electronics, programming,
-      motor control and sensor technology to create
-      an electric vehicle prototype with smart
-      safety features.
-    </p>
-
-
-    <!-- SUSTAINABLE DEVELOPMENT GOALS -->
 
     <h2>UN Sustainable Development Goals</h2>
 
     <p>
-      The No-Wall-E prototype focuses on two of the United
-      Nations Sustainable Development Goals (SDGs):
+      No-Wall-E focuses on two of the United Nations
+      Sustainable Development Goals (SDGs):
     </p>
 
     <ul>
@@ -317,23 +283,20 @@
       <li>
         <strong>SDG 11 – Sustainable Cities and Communities:</strong>
         The prototype demonstrates how electric vehicle technology
-        can be combined with automatic safety features. The aim is
-        to explore a more sustainable and safer approach to mobility.
+        can be combined with automatic safety features to explore
+        a more sustainable and safer approach to mobility.
       </li>
 
       <li>
         <strong>SDG 13 – Climate Action:</strong>
-        One of the main motivations behind No-Wall-E is to explore
-        alternatives to gasoline and diesel-powered vehicles.
-        The prototype uses electric motors and produces no direct
-        exhaust emissions during operation. It demonstrates the
-        concept of electric mobility on a small scale.
+        The prototype explores electric mobility as an alternative
+        to gasoline and diesel-powered vehicles. It produces no
+        direct exhaust emissions during operation, although its
+        overall environmental impact has not been measured.
       </li>
 
     </ul>
 
-
-    <!-- REQUIREMENT ANALYSIS -->
 
     <h2>Requirement Analysis</h2>
 
@@ -342,16 +305,8 @@
       electric motors and automatic safety features.
     </p>
 
-    <p>
-      The vehicle must be electrically powered and controlled
-      using an infrared remote control. The ultrasonic sensor
-      must automatically measure the distance to objects
-      in front of the vehicle.
-    </p>
-
-    <p>The system must meet the following requirements:</p>
-
     <ul>
+
       <li>Battery-powered operation.</li>
 
       <li>
@@ -369,22 +324,20 @@
       </li>
 
       <li>
-        Red LED and buzzer turned off when the measured
-        distance is 20 cm or greater.
+        Red LED and buzzer turned off at distances
+        of 20 cm or greater.
       </li>
 
-      <li>Automatic left turn signal when turning left.</li>
-
-      <li>Automatic right turn signal when turning right.</li>
+      <li>Automatic left and right turn signals.</li>
 
       <li>
         Turn signals turned off when driving straight
-        or when the vehicle stops.
+        or stopping.
       </li>
 
       <li>
-        Automatic collection of distance measurements
-        through the Arduino Serial Monitor.
+        Automatic data collection through the Arduino
+        Serial Monitor.
       </li>
 
       <li>
@@ -394,8 +347,6 @@
     </ul>
 
 
-    <!-- SYSTEM LIMITATIONS -->
-
     <h2>System Limitations</h2>
 
     <ul>
@@ -403,22 +354,19 @@
       <li>
         <strong>Limited Arduino pins:</strong>
         The Arduino Uno has a limited number of available
-        pins, which requires careful planning when connecting
-        all the electronic components.
+        pins, which requires careful planning.
       </li>
 
       <li>
         <strong>Budget and component limitations:</strong>
-        Some electronic components can be expensive.
-        Reusing suitable components from previous projects
-        helps reduce the overall project cost.
+        Reusing components from previous projects helps
+        reduce the overall project cost.
       </li>
 
       <li>
         <strong>Sensor limitations:</strong>
         The ultrasonic sensor may have difficulty detecting
-        small objects, soft materials or objects positioned
-        at certain angles.
+        small, soft or angled objects.
       </li>
 
       <li>
@@ -429,17 +377,15 @@
 
       <li>
         <strong>Programming challenges:</strong>
-        Controlling the motors, sensor, buzzer and automatic
-        turn signals at the same time can be challenging.
-        Non-blocking timing using <code>millis()</code> and
-        <code>micros()</code> can help manage these functions.
+        Controlling multiple components at the same time
+        requires careful programming.
       </li>
 
       <li>
         <strong>Prototype limitations:</strong>
-        No-Wall-E is a small-scale prototype. Its functionality
-        does not establish the environmental performance or
-        road safety of a full-size electric vehicle.
+        No-Wall-E is a small-scale prototype and does not
+        establish the environmental performance or road
+        safety of a full-size electric vehicle.
       </li>
 
     </ul>
@@ -455,24 +401,13 @@
 
     <p>
       The Arduino Uno receives commands from the infrared
-      remote control and controls the four electric motors
-      through an L298N motor driver in the physical prototype.
+      remote control and controls the four DC motors.
+      The ultrasonic sensor provides distance measurements
+      for the warning LED and buzzer.
     </p>
 
     <p>
-      The HC-SR04 ultrasonic sensor provides distance
-      measurements to the Arduino. Based on these measurements,
-      the Arduino automatically controls the red warning LED
-      and the buzzer.
-    </p>
-
-    <p>
-      The Arduino also controls the two yellow LEDs
-      used as automatic turn signals.
-    </p>
-
-    <p>
-      The circuit simulation uses an L293D motor driver,
+      The Tinkercad simulation uses an L293D motor driver,
       while the physical prototype uses an L298N motor driver.
     </p>
 
@@ -482,93 +417,6 @@
 
     <p class="figure-caption">
       Figure 1. Circuit simulation of No-Wall-E.
-    </p>
-
-
-    <h3>Arduino Pin Connections</h3>
-
-    <table>
-      <thead>
-        <tr>
-          <th>Component</th>
-          <th>Connection</th>
-          <th>Arduino Pin</th>
-        </tr>
-      </thead>
-
-      <tbody>
-        <tr>
-          <td>IR Receiver</td>
-          <td>Signal</td>
-          <td>D6</td>
-        </tr>
-
-        <tr>
-          <td>L298N Motor Driver</td>
-          <td>IN1</td>
-          <td>D7</td>
-        </tr>
-
-        <tr>
-          <td>L298N Motor Driver</td>
-          <td>IN2</td>
-          <td>D2</td>
-        </tr>
-
-        <tr>
-          <td>L298N Motor Driver</td>
-          <td>IN3</td>
-          <td>D3</td>
-        </tr>
-
-        <tr>
-          <td>L298N Motor Driver</td>
-          <td>IN4</td>
-          <td>D4</td>
-        </tr>
-
-        <tr>
-          <td>HC-SR04</td>
-          <td>TRIG</td>
-          <td>D8</td>
-        </tr>
-
-        <tr>
-          <td>HC-SR04</td>
-          <td>ECHO</td>
-          <td>D9</td>
-        </tr>
-
-        <tr>
-          <td>Passive Buzzer</td>
-          <td>Signal</td>
-          <td>D10</td>
-        </tr>
-
-        <tr>
-          <td>Red Warning LED</td>
-          <td>Output</td>
-          <td>D11</td>
-        </tr>
-
-        <tr>
-          <td>Left Yellow LED</td>
-          <td>Output</td>
-          <td>D12</td>
-        </tr>
-
-        <tr>
-          <td>Right Yellow LED</td>
-          <td>Output</td>
-          <td>D13</td>
-        </tr>
-      </tbody>
-    </table>
-
-    <p>
-      The table shows the signal pin assignments used in the
-      physical prototype. Power and ground connections are
-      not included in this table.
     </p>
 
   </section>
@@ -581,29 +429,16 @@
     <h2>Environmental Impact Assessment</h2>
 
     <p>
-      One of the main motivations behind No-Wall-E was
-      to explore a more environmentally responsible
-      alternative to fuel-powered vehicles.
+      Environmental awareness was one of the main motivations
+      behind No-Wall-E. The prototype uses electric motors
+      instead of a combustion engine and produces no direct
+      exhaust emissions during operation.
     </p>
 
     <p>
-      My proposed solution is a small electric vehicle
-      prototype that uses battery-powered DC motors
-      instead of a combustion engine. The prototype
-      produces no direct exhaust emissions during operation.
-    </p>
-
-    <p>
-      However, electric vehicles are not completely free
-      from environmental impacts. Batteries, electricity,
-      electronic components and plastic materials must
-      also be considered.
-    </p>
-
-    <p>
-      The following table evaluates the environmental
-      advantages, disadvantages and possible improvements
-      of No-Wall-E.
+      However, batteries, electricity, electronic components
+      and plastic materials still have environmental impacts.
+      The following table evaluates the prototype.
     </p>
 
     <table>
@@ -620,21 +455,20 @@
       <tbody>
 
         <tr>
-
           <td><strong>Electric Motors</strong></td>
 
           <td>
             <ul>
-              <li>No direct exhaust emissions during operation.</li>
+              <li>No direct exhaust emissions.</li>
               <li>No gasoline or diesel required.</li>
-              <li>Motors can be reused in future projects.</li>
+              <li>Reusable components.</li>
             </ul>
           </td>
 
           <td>
             <ul>
-              <li>Electricity is required to operate the motors.</li>
-              <li>Motor production requires materials and energy.</li>
+              <li>Require electricity to operate.</li>
+              <li>Production requires materials and energy.</li>
             </ul>
           </td>
 
@@ -644,26 +478,22 @@
               <li>Avoid unnecessary motor operation.</li>
             </ul>
           </td>
-
         </tr>
 
         <tr>
-
           <td><strong>Batteries</strong></td>
 
           <td>
             <ul>
               <li>Provide electrical energy without burning fuel
                   inside the vehicle.</li>
-              <li>Allow the prototype to operate independently.</li>
             </ul>
           </td>
 
           <td>
             <ul>
-              <li>Battery production requires natural resources.</li>
+              <li>Production requires natural resources.</li>
               <li>Disposable batteries create waste.</li>
-              <li>Incorrect disposal can harm the environment.</li>
             </ul>
           </td>
 
@@ -673,54 +503,47 @@
               <li>Recycle used batteries responsibly.</li>
             </ul>
           </td>
-
         </tr>
 
         <tr>
-
           <td><strong>Energy Consumption</strong></td>
 
           <td>
             <ul>
-              <li>LEDs require relatively little electrical power.</li>
+              <li>LEDs require relatively little power.</li>
               <li>Warning outputs activate only when needed.</li>
             </ul>
           </td>
 
           <td>
             <ul>
-              <li>Four DC motors require electrical energy.</li>
-              <li>The motor driver loses some energy as heat.</li>
-              <li>Energy consumption depends on operating conditions.</li>
+              <li>Motors require electrical energy.</li>
+              <li>The motor driver loses energy as heat.</li>
             </ul>
           </td>
 
           <td>
             <ul>
-              <li>Use a more energy-efficient motor driver.</li>
+              <li>Use more energy-efficient components.</li>
               <li>Reduce unnecessary power consumption.</li>
-              <li>Measure actual energy consumption.</li>
             </ul>
           </td>
-
         </tr>
 
         <tr>
-
           <td><strong>Materials</strong></td>
 
           <td>
             <ul>
-              <li>The prototype uses reusable components.</li>
-              <li>Individual components can be replaced if damaged.</li>
+              <li>Components can be reused.</li>
+              <li>Individual parts can be replaced.</li>
             </ul>
           </td>
 
           <td>
             <ul>
               <li>Plastic production requires natural resources.</li>
-              <li>Electronic components contain metals
-                  and other materials.</li>
+              <li>Electronic components contain metals.</li>
             </ul>
           </td>
 
@@ -728,73 +551,42 @@
             <ul>
               <li>Use recycled materials where possible.</li>
               <li>Reduce unnecessary material consumption.</li>
-              <li>Repair damaged parts instead of replacing
-                  the entire prototype.</li>
             </ul>
           </td>
-
         </tr>
 
         <tr>
-
           <td><strong>Electronic Waste</strong></td>
 
           <td>
             <ul>
-              <li>The Arduino Uno can be reused.</li>
-              <li>Sensors, LEDs and motors can be used
-                  in future projects.</li>
-              <li>Existing components reduce the need
-                  to purchase new materials.</li>
+              <li>Existing components are reused.</li>
+              <li>Components can be used in future projects.</li>
             </ul>
           </td>
 
           <td>
             <ul>
-              <li>Damaged electronic components can become waste.</li>
+              <li>Damaged components can become waste.</li>
               <li>Incorrect disposal can harm the environment.</li>
             </ul>
           </td>
 
           <td>
             <ul>
-              <li>Reuse working electronic components.</li>
               <li>Repair components where possible.</li>
-              <li>Dispose of electronic waste responsibly.</li>
+              <li>Recycle electronic waste responsibly.</li>
             </ul>
           </td>
-
         </tr>
 
       </tbody>
 
     </table>
 
-
-    <h3>Overall Environmental Evaluation</h3>
-
-    <p>
-      No-Wall-E demonstrates a possible approach to combining
-      electric mobility, environmental awareness and automatic
-      safety features in a small-scale prototype.
-    </p>
-
-    <p>
-      Although the prototype produces no direct exhaust
-      emissions during operation, its overall environmental
-      impact depends on energy consumption, battery selection,
-      materials and component disposal.
-    </p>
-
-    <p>
-      Reusing electronic components from previous projects
-      can help reduce material consumption, electronic waste
-      and unnecessary purchases.
-    </p>
-
     <p>
       Future improvements could include rechargeable batteries,
-      a more energy-efficient motor driver and recycled materials.
+      more energy-efficient components and recycled materials.
       The actual energy consumption and overall environmental
       impact of the prototype have not been measured.
     </p>
@@ -809,20 +601,15 @@
     <h2>Bill of Materials (BoM)</h2>
 
     <p>
-      The following table shows the components used to build
-      the No-Wall-E electric vehicle prototype.
+      Some of the components used in No-Wall-E were already
+      available from previous projects and did not need to
+      be purchased again.
     </p>
 
     <p>
-      Some of the electronic components were already available
-      from previous projects and did not need to be purchased again.
-    </p>
-
-    <p>
-      The prices in the table represent estimated online retail
-      prices rather than actual project expenses. All prices are
-      in Canadian dollars (CAD). Shipping costs and taxes
-      are not included.
+      The prices below represent estimated online retail prices
+      in Canadian dollars (CAD), rather than actual project
+      expenses. Shipping and taxes are not included.
     </p>
 
     <table>
@@ -845,10 +632,8 @@
           <td>$35.99</td>
           <td>$35.99</td>
           <td>
-            <a href="https://www.canadarobotix.com/"
-               target="_blank" rel="noopener noreferrer">
-              Canada Robotix
-            </a>
+            <a href="https://www.canadarobotix.com/" target="_blank"
+               rel="noopener noreferrer">Canada Robotix</a>
           </td>
         </tr>
 
@@ -859,9 +644,7 @@
           <td>$4.19</td>
           <td>
             <a href="https://x2robotics.ca/motor-drivers-and-controllers/l298n-motor-driver-board-2a"
-               target="_blank" rel="noopener noreferrer">
-              X2 Robotics
-            </a>
+               target="_blank" rel="noopener noreferrer">X2 Robotics</a>
           </td>
         </tr>
 
@@ -872,9 +655,7 @@
           <td>$25.19</td>
           <td>
             <a href="https://x2robotics.ca/4wd-smart-robot-car-chassis-kit-clear"
-               target="_blank" rel="noopener noreferrer">
-              X2 Robotics
-            </a>
+               target="_blank" rel="noopener noreferrer">X2 Robotics</a>
           </td>
         </tr>
 
@@ -885,9 +666,7 @@
           <td>$3.49</td>
           <td>
             <a href="https://x2robotics.ca/hc-sr04-ultrasonic-ranging-sensor-5v"
-               target="_blank" rel="noopener noreferrer">
-              X2 Robotics
-            </a>
+               target="_blank" rel="noopener noreferrer">X2 Robotics</a>
           </td>
         </tr>
 
@@ -898,9 +677,7 @@
           <td>$4.59</td>
           <td>
             <a href="https://x2robotics.ca/infrared-ir-wireless-remote-control-kit-17-keys"
-               target="_blank" rel="noopener noreferrer">
-              X2 Robotics
-            </a>
+               target="_blank" rel="noopener noreferrer">X2 Robotics</a>
           </td>
         </tr>
 
@@ -911,9 +688,7 @@
           <td>$1.00</td>
           <td>
             <a href="https://www.amazon.ca/s?k=arduino+passive+buzzer"
-               target="_blank" rel="noopener noreferrer">
-              Amazon Canada
-            </a>
+               target="_blank" rel="noopener noreferrer">Amazon Canada</a>
           </td>
         </tr>
 
@@ -924,9 +699,7 @@
           <td>$0.20</td>
           <td>
             <a href="https://www.amazon.ca/s?k=red+led+5mm"
-               target="_blank" rel="noopener noreferrer">
-              Amazon Canada
-            </a>
+               target="_blank" rel="noopener noreferrer">Amazon Canada</a>
           </td>
         </tr>
 
@@ -937,9 +710,7 @@
           <td>$0.40</td>
           <td>
             <a href="https://www.amazon.ca/s?k=yellow+led+5mm"
-               target="_blank" rel="noopener noreferrer">
-              Amazon Canada
-            </a>
+               target="_blank" rel="noopener noreferrer">Amazon Canada</a>
           </td>
         </tr>
 
@@ -950,9 +721,7 @@
           <td>$0.30</td>
           <td>
             <a href="https://www.amazon.ca/s?k=330+ohm+resistors"
-               target="_blank" rel="noopener noreferrer">
-              Amazon Canada
-            </a>
+               target="_blank" rel="noopener noreferrer">Amazon Canada</a>
           </td>
         </tr>
 
@@ -963,9 +732,7 @@
           <td>$4.95</td>
           <td>
             <a href="https://www.amazon.ca/s?k=arduino+breadboard"
-               target="_blank" rel="noopener noreferrer">
-              Amazon Canada
-            </a>
+               target="_blank" rel="noopener noreferrer">Amazon Canada</a>
           </td>
         </tr>
 
@@ -976,9 +743,7 @@
           <td>$3.50</td>
           <td>
             <a href="https://www.amazon.ca/s?k=arduino+jumper+wires"
-               target="_blank" rel="noopener noreferrer">
-              Amazon Canada
-            </a>
+               target="_blank" rel="noopener noreferrer">Amazon Canada</a>
           </td>
         </tr>
 
@@ -989,9 +754,7 @@
           <td>$1.99</td>
           <td>
             <a href="https://www.canadarobotix.com/"
-               target="_blank" rel="noopener noreferrer">
-              Canada Robotix
-            </a>
+               target="_blank" rel="noopener noreferrer">Canada Robotix</a>
           </td>
         </tr>
 
@@ -1002,9 +765,7 @@
           <td>$8.47</td>
           <td>
             <a href="https://www.walmart.ca/en/browse/electronics/batteries/aa-batteries/10003-20036-6000199041979"
-               target="_blank" rel="noopener noreferrer">
-              Walmart Canada
-            </a>
+               target="_blank" rel="noopener noreferrer">Walmart Canada</a>
           </td>
         </tr>
 
@@ -1013,9 +774,7 @@
       <tfoot>
 
         <tr>
-          <td colspan="3">
-            <strong>Estimated Total Purchase Cost</strong>
-          </td>
+          <td colspan="3"><strong>Estimated Total Purchase Cost</strong></td>
           <td><strong>$93.26</strong></td>
           <td>—</td>
         </tr>
@@ -1024,33 +783,9 @@
 
     </table>
 
-
-    <h3>Cost and Sustainability Considerations</h3>
-
-    <p>
-      The estimated total cost of purchasing the listed
-      components for No-Wall-E is $93.26 CAD. However,
-      this amount does not represent the actual project
-      expenses because some components were already
-      available from previous projects.
-    </p>
-
     <p>
       Reusing existing electronic components helps reduce
-      project costs, unnecessary material consumption
-      and electronic waste.
-    </p>
-
-    <p>
-      Many of the components, including the Arduino Uno,
-      sensors, LEDs, motor driver and DC motors, can also
-      be reused in future projects.
-    </p>
-
-    <p>
-      A possible future improvement would be to use suitable
-      rechargeable batteries instead of disposable batteries
-      to reduce battery waste.
+      project costs, material consumption and electronic waste.
     </p>
 
   </section>
@@ -1063,23 +798,10 @@
     <h2>Prototype</h2>
 
     <p>
-      The physical prototype of No-Wall-E consists of
-      a four-wheel electric vehicle controlled by
-      an Arduino Uno.
-    </p>
-
-    <p>
-      The prototype represents my proposed solution
+      The physical prototype represents my proposed solution
       and demonstrates the concept of combining electric
       mobility with automatic safety features.
     </p>
-
-    <p>
-      The following images show the physical prototype
-      from different angles, including its electronic
-      components and wiring.
-    </p>
-
 
     <h3>Front View</h3>
 
@@ -1089,9 +811,8 @@
          class="project-image">
 
     <p class="figure-caption">
-      Figure 2. Front view of the No-Wall-E electric vehicle prototype.
+      Figure 2. Front view of No-Wall-E.
     </p>
-
 
     <h3>Top View</h3>
 
@@ -1100,18 +821,17 @@
          class="project-image">
 
     <p class="figure-caption">
-      Figure 3. Top view of the No-Wall-E prototype.
+      Figure 3. Top view of No-Wall-E.
     </p>
-
 
     <h3>Electronic Components and Wiring</h3>
 
     <img src="img/wiring.jpeg"
-         alt="Electronic components and wiring of No-Wall-E"
+         alt="Electronic components and wiring"
          class="project-image">
 
     <p class="figure-caption">
-      Figure 4. Electronic components and wiring of the physical prototype.
+      Figure 4. Electronic components and wiring.
     </p>
 
   </section>
@@ -1124,21 +844,9 @@
     <h2>Arduino Code</h2>
 
     <p>
-      The following Arduino program was developed for the physical
-      No-Wall-E electric vehicle prototype.
-    </p>
-
-    <p>
-      The program controls the four DC motors, infrared remote
-      control, ultrasonic sensor, warning LED, buzzer and
-      automatic turn signals.
-    </p>
-
-    <p>
-      The program uses non-blocking timing with millis() and
-      micros() to manage multiple functions simultaneously.
-      A data logging function is also included to collect
-      information through the Arduino Serial Monitor.
+      The following Arduino program was developed to control
+      the motors, infrared remote control, ultrasonic sensor,
+      warning LED, buzzer and automatic turn signals.
     </p>
 
     <div class="code-container">
@@ -1573,9 +1281,9 @@ void logData() {
     </div>
 
     <p>
-      The program represents the latest developed version.
-      Its complete functionality could not be verified
-      on the final physical prototype.
+      This is the latest developed version of the Arduino
+      program. Its complete functionality could not be
+      verified on the final physical prototype.
     </p>
 
   </section>
@@ -1588,137 +1296,18 @@ void logData() {
     <h2>Data Logging</h2>
 
     <p>
-      A data logging function was included in the Arduino program
-      to evaluate the functionality of the No-Wall-E prototype.
+      The Arduino program includes a data logging function
+      that displays the time, distance, warning status and
+      commanded motor status in the Serial Monitor every second.
     </p>
 
     <p>
-      The ultrasonic sensor is programmed to measure the distance
-      to obstacles every 200 milliseconds. The Arduino sends
-      information to the Serial Monitor every second using a
-      baud rate of 115200.
+      The purpose is to evaluate whether the warning system
+      responds correctly when an obstacle is detected closer
+      than 20 cm.
     </p>
-
-    <p>
-      The purpose of collecting this data is to evaluate whether
-      the automatic warning system responds correctly when an
-      obstacle is detected closer than 20 cm.
-    </p>
-
-    <table>
-
-      <thead>
-        <tr>
-          <th>Data Parameter</th>
-          <th>Description</th>
-          <th>Unit / Status</th>
-        </tr>
-      </thead>
-
-      <tbody>
-
-        <tr>
-          <td>Time</td>
-          <td>Elapsed time since the Arduino started.</td>
-          <td>Milliseconds (ms)</td>
-        </tr>
-
-        <tr>
-          <td>Distance</td>
-          <td>Distance measured by the ultrasonic sensor.</td>
-          <td>Centimetres (cm)</td>
-        </tr>
-
-        <tr>
-          <td>Warning Status</td>
-          <td>Indicates whether the warning system is active.</td>
-          <td>ON / OFF</td>
-        </tr>
-
-        <tr>
-          <td>Motor Status</td>
-          <td>Indicates whether a movement command is active.</td>
-          <td>ON / OFF</td>
-        </tr>
-
-        <tr>
-          <td>Invalid Measurement</td>
-          <td>Indicates that no valid echo was received.</td>
-          <td>No echo</td>
-        </tr>
-
-      </tbody>
-
-    </table>
-
-    <p>
-      The motor status represents the programmed movement state
-      rather than a direct measurement of motor rotation.
-      The Serial Monitor displays the recorded information,
-      but the program does not automatically save it to a file.
-    </p>
-
-
-    <h3>Data Collection Settings</h3>
-
-    <table>
-
-      <thead>
-        <tr>
-          <th>Parameter</th>
-          <th>Programmed Value</th>
-        </tr>
-      </thead>
-
-      <tbody>
-
-        <tr>
-          <td>Warning Distance</td>
-          <td>20 cm</td>
-        </tr>
-
-        <tr>
-          <td>Sensor Measurement Interval</td>
-          <td>200 ms</td>
-        </tr>
-
-        <tr>
-          <td>Data Logging Interval</td>
-          <td>1000 ms</td>
-        </tr>
-
-        <tr>
-          <td>Turn Signal Interval</td>
-          <td>500 ms</td>
-        </tr>
-
-        <tr>
-          <td>Staggered Motor Start</td>
-          <td>150 ms</td>
-        </tr>
-
-        <tr>
-          <td>Remote Control Timeout</td>
-          <td>500 ms</td>
-        </tr>
-
-        <tr>
-          <td>Serial Monitor Baud Rate</td>
-          <td>115200</td>
-        </tr>
-
-      </tbody>
-
-    </table>
-
 
     <h3>Expected Warning System Behaviour</h3>
-
-    <p>
-      The following table presents the expected behaviour
-      of the warning system based on the programmed
-      distance threshold.
-    </p>
 
     <table>
 
@@ -1727,59 +1316,39 @@ void logData() {
           <th>Distance</th>
           <th>Red LED</th>
           <th>Buzzer</th>
-          <th>Warning Status</th>
         </tr>
       </thead>
 
       <tbody>
 
         <tr>
-          <td>50 cm</td>
-          <td>OFF</td>
-          <td>OFF</td>
-          <td>Inactive</td>
-        </tr>
-
-        <tr>
           <td>40 cm</td>
           <td>OFF</td>
           <td>OFF</td>
-          <td>Inactive</td>
         </tr>
 
         <tr>
           <td>30 cm</td>
           <td>OFF</td>
           <td>OFF</td>
-          <td>Inactive</td>
         </tr>
 
         <tr>
           <td>20 cm</td>
           <td>OFF</td>
           <td>OFF</td>
-          <td>Inactive</td>
         </tr>
 
         <tr>
           <td>15 cm</td>
           <td>ON</td>
           <td>ON</td>
-          <td>Active</td>
         </tr>
 
         <tr>
           <td>10 cm</td>
           <td>ON</td>
           <td>ON</td>
-          <td>Active</td>
-        </tr>
-
-        <tr>
-          <td>No echo</td>
-          <td>OFF</td>
-          <td>OFF</td>
-          <td>Inactive</td>
         </tr>
 
       </tbody>
@@ -1787,28 +1356,11 @@ void logData() {
     </table>
 
     <p>
-      <em>
-        The values above represent expected system behaviour
-        based on the Arduino program. They are not recorded
-        experimental measurements.
-      </em>
-    </p>
-
-
-    <h3>Data Collection Limitations</h3>
-
-    <p>
-      Although the data logging function was included in the
-      Arduino program, a complete final dataset could not be
-      collected because the physical prototype stopped working
-      correctly during the final stage of development.
-    </p>
-
-    <p>
-      Therefore, the data logging section documents the
-      implemented programming method and the expected
-      system behaviour rather than presenting unverified
-      experimental results.
+      The table shows the expected behaviour based on the
+      Arduino program, not actual recorded measurements.
+      A complete dataset could not be collected because
+      the prototype stopped working during the final
+      stage of development.
     </p>
 
   </section>
@@ -1821,15 +1373,9 @@ void logData() {
     <h2>Testing &amp; Results</h2>
 
     <p>
-      During the development of No-Wall-E, the electronic
-      components and individual functions were tested separately
-      before being combined into one complete system.
-    </p>
-
-    <p>
-      This testing method helped identify technical problems
-      and made it easier to determine which parts of the
-      prototype were functioning correctly.
+      During development, I tested the electronic components
+      and individual functions separately before combining
+      them into one system.
     </p>
 
     <table>
@@ -1846,7 +1392,7 @@ void logData() {
 
         <tr>
           <td>Ultrasonic Sensor</td>
-          <td>Measure the distance to obstacles.</td>
+          <td>Measure distances to obstacles.</td>
           <td class="passed">Passed</td>
         </tr>
 
@@ -1864,19 +1410,19 @@ void logData() {
 
         <tr>
           <td>Left Turn Signal</td>
-          <td>Automatically blink when turning left.</td>
+          <td>Blink when turning left.</td>
           <td class="passed">Passed</td>
         </tr>
 
         <tr>
           <td>Right Turn Signal</td>
-          <td>Automatically blink when turning right.</td>
+          <td>Blink when turning right.</td>
           <td class="passed">Passed</td>
         </tr>
 
         <tr>
           <td>Infrared Remote Control</td>
-          <td>Receive and process remote control commands.</td>
+          <td>Receive remote control commands.</td>
           <td class="passed">Passed</td>
         </tr>
 
@@ -1900,12 +1446,12 @@ void logData() {
 
         <tr>
           <td>Final Integrated System</td>
-          <td>Operate all functions together reliably.</td>
+          <td>Operate all functions together.</td>
           <td class="failed">Not Operational</td>
         </tr>
 
         <tr>
-          <td>Final Data Logging Validation</td>
+          <td>Data Logging</td>
           <td>Collect a complete experimental dataset.</td>
           <td class="unstable">Not Completed</td>
         </tr>
@@ -1915,39 +1461,15 @@ void logData() {
     </table>
 
     <p>
-      <em>
-        The successful test results refer to individual tests
-        completed during the development process and do not
-        represent the current condition of the final prototype.
-      </em>
-    </p>
-
-
-    <h3>Evaluation of Results</h3>
-
-    <p>
-      The individual tests showed that several electronic
-      components and programmed functions worked as expected.
-      However, problems occurred when all the functions were
-      combined into one complete system.
-    </p>
-
-    <p>
-      The prototype experienced difficulties when operating
-      all four DC motors simultaneously. Different troubleshooting
-      methods and programming improvements were attempted.
-    </p>
-
-    <p>
-      Although several individual functions were successfully
-      tested, the final integrated prototype was not fully
-      operational at the end of development.
+      The successful results refer to earlier individual tests.
+      Although several functions worked separately, the final
+      integrated prototype was not fully operational.
     </p>
 
   </section>
 
 
-  <!-- CONCLUSION AND REFLECTIONS -->
+  <!-- CONCLUSION -->
 
   <section id="conclusion">
 
@@ -1960,148 +1482,52 @@ void logData() {
     </p>
 
     <p>
-      The purpose of this project was to explore electric
-      mobility as an alternative to fuel-powered vehicles
-      and demonstrate how simple electronic systems can
-      be combined with intelligent warning features.
+      During development, I successfully tested the ultrasonic
+      sensor, LEDs, buzzer, infrared remote control and automatic
+      turn signals. However, combining all the functions into
+      one system presented several technical challenges.
     </p>
-
-    <p>
-      During the development process, I successfully tested
-      several individual functions, including the ultrasonic
-      sensor, warning LED, buzzer, infrared remote control
-      and automatic turn signals.
-    </p>
-
-    <p>
-      However, combining all the functions into one system
-      presented several technical challenges. Although different
-      solutions were explored, the final prototype was not fully
-      operational at the end of the project.
-    </p>
-
-
-    <h3>What I Learned</h3>
-
-    <ul>
-
-      <li>
-        <strong>Arduino Programming:</strong>
-        I gained experience programming an Arduino Uno and
-        controlling multiple electronic components.
-      </li>
-
-      <li>
-        <strong>Motor Control:</strong>
-        I learned how an L298N motor driver can be used
-        to control the direction of DC motors.
-      </li>
-
-      <li>
-        <strong>Sensor Technology:</strong>
-        I learned how ultrasonic sensors measure distances
-        using sound waves and how these measurements can
-        control an automatic warning system.
-      </li>
-
-      <li>
-        <strong>Non-Blocking Programming:</strong>
-        I learned how millis() and micros() can be used
-        to manage several functions without relying on
-        blocking delays.
-      </li>
-
-      <li>
-        <strong>Troubleshooting:</strong>
-        I learned the importance of testing individual
-        components before combining them into a complete
-        embedded system.
-      </li>
-
-      <li>
-        <strong>Environmental Awareness:</strong>
-        I gained a better understanding of the environmental
-        advantages and limitations of electric vehicle
-        technology and the importance of reusing materials.
-      </li>
-
-    </ul>
-
 
     <h3>Challenges and Solutions</h3>
 
     <p>
-      One of the main challenges was combining motor control,
-      remote control, distance measurements and automatic
-      warning features into one Arduino program.
+      During troubleshooting, I identified damaged battery
+      connection wires and tested the components separately.
+      I also introduced staggered motor starting and
+      non-blocking programming to improve the system.
     </p>
 
     <p>
-      During troubleshooting, damaged battery connection
-      wires were identified. The batteries and battery holder
-      were also replaced during the development process.
-    </p>
-
-    <p>
-      To address the difficulties associated with starting
-      all four motors simultaneously, a staggered motor start
-      of 150 milliseconds was introduced into the Arduino
-      program.
-    </p>
-
-    <p>
-      Non-blocking programming was also introduced to improve
-      the management of motor control, ultrasonic measurements,
-      turn signals and the warning system.
-    </p>
-
-    <p>
-      Despite these improvements, the final integrated system
-      did not operate reliably. The exact cause of the final
+      Despite these attempts, the final prototype was not
+      fully operational. The exact cause of the final
       malfunction could not be confirmed.
     </p>
 
+    <h3>What I Learned</h3>
+
+    <p>
+      Through this project, I gained practical experience in
+      electronics, Arduino programming, motor control,
+      sensor technology and troubleshooting.
+      I also learned the importance of testing individual
+      components before combining them into a complete system.
+    </p>
 
     <h3>Future Improvements</h3>
 
     <ul>
-
-      <li>Improve the reliability of the integrated system.</li>
-
-      <li>Complete the final functional testing.</li>
-
-      <li>Collect and analyse actual experimental data.</li>
-
-      <li>Improve cable management and component connections.</li>
-
-      <li>Explore a more energy-efficient motor driver.</li>
-
+      <li>Improve system reliability.</li>
+      <li>Complete the final testing and data collection.</li>
+      <li>Improve component connections and cable management.</li>
       <li>Use suitable rechargeable batteries.</li>
-
-      <li>Continue reusing electronic components where possible.</li>
-
+      <li>Continue reusing electronic components.</li>
     </ul>
 
-
-    <h3>Final Reflection</h3>
-
     <p>
-      Although the final prototype did not meet all the
-      initial requirements, the project provided valuable
-      practical experience in electronics, programming,
-      troubleshooting and system integration.
-    </p>
-
-    <p>
-      No-Wall-E represents my proposed solution on a small
-      scale and demonstrates the concept of combining electric
-      vehicle technology with automatic safety features.
-    </p>
-
-    <p>
-      The project also highlights the importance of considering
-      environmental responsibility throughout the design
-      and development process.
+      Although the prototype did not meet all the initial
+      requirements, the project provided valuable practical
+      experience and demonstrated the concept of combining
+      electric mobility with automatic safety features.
     </p>
 
   </section>
@@ -2120,7 +1546,7 @@ void logData() {
         <em>Goal 11: Sustainable Cities and Communities.</em>
         <a href="https://sdgs.un.org/goals/goal11"
            target="_blank" rel="noopener noreferrer">
-          United Nations – SDG 11
+          United Nations
         </a>
       </li>
 
@@ -2129,12 +1555,12 @@ void logData() {
         <em>Goal 13: Climate Action.</em>
         <a href="https://sdgs.un.org/goals/goal13"
            target="_blank" rel="noopener noreferrer">
-          United Nations – SDG 13
+          United Nations
         </a>
       </li>
 
       <li>
-        Arduino.
+        Arduino. (n.d.).
         <em>Arduino Uno Rev3.</em>
         <a href="https://docs.arduino.cc/hardware/uno-rev3/"
            target="_blank" rel="noopener noreferrer">
@@ -2143,7 +1569,7 @@ void logData() {
       </li>
 
       <li>
-        Arduino.
+        Arduino. (n.d.).
         <em>millis() function.</em>
         <a href="https://docs.arduino.cc/language-reference/en/functions/time/millis/"
            target="_blank" rel="noopener noreferrer">
@@ -2152,7 +1578,7 @@ void logData() {
       </li>
 
       <li>
-        Arduino.
+        Arduino. (n.d.).
         <em>micros() function.</em>
         <a href="https://docs.arduino.cc/language-reference/en/functions/time/micros/"
            target="_blank" rel="noopener noreferrer">
@@ -2165,39 +1591,12 @@ void logData() {
         <em>IRremote Library Documentation.</em>
         <a href="https://github.com/Arduino-IRremote/Arduino-IRremote"
            target="_blank" rel="noopener noreferrer">
-          Arduino-IRremote GitHub
+          GitHub
         </a>
       </li>
 
       <li>
-        Arduino Project Hub.
-        <em>Ultrasonic sensor projects.</em>
-        <a href="https://projecthub.arduino.cc/projects/tags/ultrasonic-sensor"
-           target="_blank" rel="noopener noreferrer">
-          Arduino Project Hub
-        </a>
-      </li>
-
-      <li>
-        Arduino Project Hub.
-        <em>Buzzer projects.</em>
-        <a href="https://create.arduino.cc/projecthub/projects/tags/buzzer"
-           target="_blank" rel="noopener noreferrer">
-          Arduino Project Hub
-        </a>
-      </li>
-
-      <li>
-        Arduino Project Hub.
-        <em>LED projects.</em>
-        <a href="https://projecthub.arduino.cc/projects/tags/led"
-           target="_blank" rel="noopener noreferrer">
-          Arduino Project Hub
-        </a>
-      </li>
-
-      <li>
-        Circuit Basics.
+        Circuit Basics. (n.d.).
         <em>How to use an ultrasonic sensor with Arduino.</em>
         <a href="https://www.circuitbasics.com/how-to-use-an-ultrasonic-sensor-with-arduino/"
            target="_blank" rel="noopener noreferrer">
@@ -2206,7 +1605,7 @@ void logData() {
       </li>
 
       <li>
-        Last Minute Engineers.
+        Last Minute Engineers. (n.d.).
         <em>Ultrasonic sensor tutorial.</em>
         <a href="https://lastminuteengineers.com/arduino-ultrasonic-sensor-tutorial/"
            target="_blank" rel="noopener noreferrer">
